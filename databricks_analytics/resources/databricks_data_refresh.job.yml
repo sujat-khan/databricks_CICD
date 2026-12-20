@@ -15,6 +15,12 @@ resources:
       #  on_failure:
       #    - your_email@example.com
 
+      parameters:
+        - name: catalog
+          default: ${var.catalog}
+        - name: schema
+          default: ${var.schema}
+
       tasks:
         - task_key: customer_361
           notebook_task:
